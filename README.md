@@ -11,6 +11,8 @@ I am a software engineer. I build and ship real products. This repo records what
 | 🤖 AI | Build AI agents that use tools, and prove their quality with evals |
 | 🔒 Security | Find and stop attacks on cloud systems and AI agents |
 
+**Frame:** [NIST AI RMF](standards.md). I learn to understand, measure and respond to the risk of AI systems: Govern, Map, Measure, Manage.
+
 ## What I can do
 
 Each claim has proof. No proof, no claim.
@@ -31,6 +33,7 @@ When a skill in the [skill map](skill-map.md) gets to ✅, add it here.
 | File | What it holds |
 |---|---|
 | [skill-map.md](skill-map.md) | All skills of the 4 tracks, with level and status |
+| [standards.md](standards.md) | NIST AI RMF track, and the other standards that I use |
 | [projects/](projects/) | One page for each project: the skills it teaches and the result |
 | [log/](log/) | One short entry each week |
 | [templates/](templates/) | The template for a log entry |
